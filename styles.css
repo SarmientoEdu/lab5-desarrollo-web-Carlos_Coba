@@ -1,0 +1,134 @@
+/* Reset general y tipografía base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #212121;
+  background-color: #f9f9f9;
+}
+
+/* Selectores de clase */
+.navbar {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 16px;
+  list-style: none;
+}
+
+.nav-link {
+  color: #1b2a4a;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.btn {
+  background-color: #e8791a;
+  color: #ffffff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.card {
+  margin-bottom: 12px;
+  padding: 8px;
+  border: 1px solid #dddddd;
+}
+
+/* Selectores de id */
+#video-player {
+  max-width: 720px;
+  margin: 24px auto;
+}
+
+#sugeridos {
+  width: 300px;
+  background-color: #eef1f6;
+  padding: 12px;
+}
+
+#pie {
+  background-color: #1b2a4a;
+  color: #ffffff;
+  padding: 16px;
+  text-align: center;
+}
+
+#pie a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Selectores de agrupación */
+h1, h2, h3 {
+  font-family: Arial, sans-serif;
+  color: #1b2a4a;
+  margin-bottom: 8px;
+}
+
+input[type="search"]:focus,
+textarea:focus {
+  outline: 2px solid #e8791a;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  padding: 12px 20px;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dddddd;
+}
+
+header form {
+  display: flex;
+  gap: 8px;
+}
+
+main {
+  padding: 16px;
+}
+
+section {
+  margin-bottom: 24px;
+}
+
+#video-player iframe {
+  max-width: 100%;
+}
+
+#video-player p,
+#video-player div {
+  margin-top: 12px;
+}
+
+textarea {
+  width: 100%;
+  max-width: 560px;
+  padding: 8px;
+  margin: 8px 0;
+}
+
+#pie ul {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  list-style: none;
+  margin-bottom: 8px;
+}
